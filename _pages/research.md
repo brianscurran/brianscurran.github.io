@@ -28,7 +28,7 @@ Individuals are commonly assumed to be more disadvantaged in higher-cost areas. 
 
 **[Misleading Estimates from Nonlinear Models with a Binary Outcome](/files/Misleading_Estimates.pdf)**<br>
 (with Bruce D. Meyer and Derek Wu)<br>
-*Under review*
+Revise and Resubmit, *Journal of Policy Analysis and Management*
 
 <details style="margin-top: -0.75em; margin-bottom: 1.75em;">
 <summary style="cursor: pointer;">Abstract</summary>
